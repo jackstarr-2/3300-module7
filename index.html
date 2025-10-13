@@ -39,7 +39,19 @@
         <p>Since the differentiator between both data frames is their number of rows and most of my cleaning was regarding the columns, I created a function to iterate over both data sets to clean them. This cleaning included trimming the white space on the summary and publisher, turning the sales data into numeric, and adding the platform, publisher, and title as factors. I also turned all the release dates into a “Month, Year” format and combined the release date from VGChartz and Metacritic into one column. Next, I dropped all sales data except North America sales and total sales. I also dropped the extra release date column, and the index columns. I exported these datasets to VGSales_union.csv and VGSales_intersect.csv, respectively. The union had 68,288 observations, and the intersect had 12,288 observations. A description of each variable is contained in Table 1.</p>
         
     </section>
-    <section id="analysis"></section>
+
+    <section id="analysis">
+        <h2>3. Analysis</h2>
+
+        <h3>3.1 Video Game Ratings and Sales</h3>
+        <p>To understand whether review scores relate to sales, I compared user (user score) and critic (meta score) ratings with total sales. The relationship exists but is limited. The meta score shows a clearer relationship to sales than the user score. This is visible in distribution plots of user vs. meta scores and in scatterplots of score vs. total sales (Figures 1–2 referenced later).</p>
+
+        <h3>3.2 Video Game Publishers</h3>
+        <p>I aggregated games by publisher to compare the number of releases, total sales, and average meta scores. There is a strong positive relationship between the number of games a publisher releases and its total sales (reflected in a high correlation and the scatterplot in Figure 3). However, the number of releases has essentially no relationship to a publisher’s average meta score (near-zero correlation; see Figure 4). A comparison of the top ten publishers by North American sales versus total sales shows the same publishers appear in both lists, just in a different order. North America typically accounts for roughly 40–60% of total units sold (Table 3).</p>
+
+        <h3>3.3 Release Date</h3>
+        <p>I created a monthly time series (by_month) to examine trends in number of games released, total sales, and average review scores. The number of releases peaked around 2010 and then declined, while sales did not show the same spike (Figure 5). Correlations between release date and sales are positive but modest, and North American sales follow a similar pattern. Seasonal effects are visible, with many top sales months occurring in October and November (slice_max results). Review scores trend downward beginning around 2000, with meta scores recovering somewhat after 2010 while user scores continue to decline (Figure 7), consistent with their respective correlations with time.</p>
+    </section>
     <section id="conclusion"></section>
   </main>
 
