@@ -52,7 +52,23 @@
         <h3>3.3 Release Date</h3>
         <p>I created a monthly time series (by_month) to examine trends in number of games released, total sales, and average review scores. The number of releases peaked around 2010 and then declined, while sales did not show the same spike (Figure 5). Correlations between release date and sales are positive but modest, and North American sales follow a similar pattern. Seasonal effects are visible, with many top sales months occurring in October and November (slice_max results). Review scores trend downward beginning around 2000, with meta scores recovering somewhat after 2010 while user scores continue to decline (Figure 7), consistent with their respective correlations with time.</p>
     </section>
-    <section id="conclusion"></section>
+
+    <section id="conclusion">
+        <h2>4. Conclusion</h2>
+
+        <p>In this project, I analyzed three aspects of video game sales: the publisher, the release date, and how a game’s sales and review scores influence each other. In summary, the results are:</p>
+
+        <p><strong>Are review scores strongly correlated with sales, and which score is a better predictor?</strong> The relationship is limited, but the meta score is a better predictor of sales than the user score.</p>
+
+        <p><strong>Have sales (and releases) increased over time?</strong> The number of games released peaked around 2010 and then declined; sales did not mirror the same spike.</p>
+
+        <p><strong>Which publishers lead sales, and does North America differ from total sales?</strong> The same ten publishers appear in both North American and total sales lists (ordering differs). Nintendo leads with the highest totals, and North America accounts for ~40–60% of units sold.</p>
+
+        <p><strong>Are ratings tied to specific consoles?</strong> The necessary console-level variables were not available in the collected data, so this remains open for future work.</p>
+
+        <p>Limitations include missing review scores for older titles, some incorrect release dates, and lack of console detail. Future work could expand data sources, link console-purchase cycles to release spikes, and test whether longer gaps between releases improve quality (higher sales and review scores).</p>
+
+    </section>
   </main>
 
   <footer></footer>
