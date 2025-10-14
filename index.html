@@ -4,7 +4,55 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Video Game Sales and Metacritic Scores</title>
+  <style>
+  /* container so wide tables can scroll on mobile */
+  .table-wrap { overflow-x: auto; }
 
+  /* match the screenshot */
+  table.table-gray {
+    border-collapse: separate;   /* needed for rounded corners */
+    border-spacing: 0;
+    width: 100%;
+    font-size: 0.95rem;
+    border: 1px solid #9ca3af;   /* outer border (neutral gray) */
+    border-radius: 6px;          /* rounded corners */
+  }
+
+  caption {
+    caption-side: top;
+    text-align: left;
+    font-style: italic;          /* "Table 1 Data Dictionary" look */
+    margin: 0 0 .4rem 0;
+  }
+
+  thead th {
+    background: #6b7280;         /* slate/gray header bar */
+    color: white;
+    font-weight: 600;
+    text-align: left;
+    padding: .55rem .7rem;
+    border-right: 1px solid #4b5563; /* inner dividers */
+  }
+  thead th:last-child { border-right: 0; }
+
+  tbody td {
+    padding: .55rem .7rem;
+    border-top: 1px solid #9ca3af;    /* row lines */
+    border-right: 1px solid #d1d5db;  /* column lines */
+    vertical-align: top;
+    background: #ffffff;
+  }
+  tbody td:last-child { border-right: 0; }
+
+  /* rounded corners for header bar + table */
+  thead th:first-child { border-top-left-radius: 6px; }
+  thead th:last-child  { border-top-right-radius: 6px; }
+  tbody tr:last-child td:first-child { border-bottom-left-radius: 6px; }
+  tbody tr:last-child td:last-child  { border-bottom-right-radius: 6px; }
+
+  /* optional: right-align numeric columns if you add class="num" */
+  td.num, th.num { text-align: right; white-space: nowrap; }
+</style>
   <style>
   :root { --figure-max: 900px; }     
 
